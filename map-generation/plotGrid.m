@@ -47,9 +47,11 @@ set(gca, 'YDir', 'normal', ...
          'XGrid', 'off', ...
          'YGrid', 'off');
 
-xlabel('X (columns)');
-ylabel('Y (rows)');
-title(sprintf('Occupancy Grid (%dx%d)', rows, cols));
+xlabel('columns of grid', 'Interpreter', 'latex');
+ylabel('rows of grid', 'Interpreter', 'latex');
+title(sprintf('\\textbf{Occupancy Grid ($%d\\times %d$)}', rows, cols), ...
+      'Interpreter', 'latex', 'FontSize', 14);
+
 
 % Optional overlay of light gridlines (for finer control)
 hold on
