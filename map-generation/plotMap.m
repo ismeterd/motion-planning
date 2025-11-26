@@ -64,8 +64,8 @@ function plotMap(Map)
     colormap(flipud(gray(2)));
 
     %-------------------- Axes formatting --------------------%
-    xlabel('$x~(\mathrm{m})$','Interpreter','latex');
-    ylabel('$y~(\mathrm{m})$','Interpreter','latex');
+    xlabel('$x~[\mathrm{m}]$','Interpreter','latex');
+    ylabel('$y~[\mathrm{m}]$','Interpreter','latex');
    title(sprintf('\\textbf{Occupancy Map ($%d \\mathrm{ m} \\times %d \\mathrm{ m}$)}', ...
        Map.x_size_m, Map.y_size_m), ...
       'Interpreter', 'latex', 'FontSize', 14);
